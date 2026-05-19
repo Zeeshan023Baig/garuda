@@ -1,0 +1,15 @@
+# C#
+bin/
+obj/
+*.user
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp files
+~$*
+~*.tmp
+*.log
+mcp_debug.txt
+plugin_v5_log.txt

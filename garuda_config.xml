@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config>
+    <ApiKey>pk.6256347da5d0fe65184f4a495d0f6f57</ApiKey>
+    <GeocodeUrl>https://us1.locationiq.com/v1/search.php</GeocodeUrl>
+</Config>

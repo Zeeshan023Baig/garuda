@@ -1,0 +1,21 @@
+# Garuda V2 Drone Specifications
+
+- **Model**: Garuda V2 - Stealth Interceptor
+- **Max Speed**: 25 m/s (approx 90 km/h)
+- **Max Altitude**: 500 meters (AGL)
+- **Flight Time**: 45 minutes with standard payload
+- **Payload Capacity**: 2.5 kg
+- **Communication Range**: 10 km (Line of Sight)
+- **Standard Protocol**: MAVLink V2 over 915MHz telemetry
+
+## Special Features
+- **AI Integration**: Onboard Garuda AI module for autonomous decision making.
+- **RAG Capability**: Can consult local manuals for troubleshooting.
+- **Safety**: Auto-RTL on failsafe or battery < 15%.
+
+## Troubleshooting
+Q: What to do if the drone is drifting?
+A: Perform an accelerometer calibration and check compass interference.
+
+Q: How to reset the AI module?
+A: Send the command "reset_ai" via the debug console.
